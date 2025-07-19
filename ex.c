@@ -31,3 +31,5 @@ int main() {
 default:
             printf("Error: Invalid operator.\n");
     }
+     return 0;
+}
